@@ -96,3 +96,6 @@ für Sie passt. Übertragen Sie die Änderungen in Ihren Fork:
 git commit -a --no-edit
 git push
 ```
+
+## Schüler
+Wulf
